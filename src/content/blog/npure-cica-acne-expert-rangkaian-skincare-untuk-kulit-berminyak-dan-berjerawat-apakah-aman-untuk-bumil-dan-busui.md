@@ -25,7 +25,7 @@ advanced:
 ---
 Selama masa kehamilan dan menyusui, perubahan hormon sering kali memicu jerawat (*pregnancy acne*). Namun, pilihan produk skincare harus ekstra hati-hati karena beberapa bahan aktif populer (seperti *Retinoid/Retinol*, *Salicylic Acid* dosis tinggi, dan *Hydroquinone*) sebaiknya dihindari.
 
-Kulit berminyak dan berjerawat memang bikin stress, apalagi kalau lagi hamil atau menyusui. Kita harus pilih produk yang lembut, efektif, dan aman untuk si kecil. NPURE Cica Acne Expert hadir sebagai rangkaian lengkap yang klaimnya “bumil & busui friendly”, jadi berikut ulasan tiap produknya berdasarkan deskripsi dan kandungan yang tercantum. Untuk pemakaian selama hamil dan menyusui, sebaiknya tetap konsultasikan dengan dokter.
+Kulit berminyak dan berjerawat memang bikin stress, apalagi kalau lagi hamil atau menyusui. Kita harus ekstra hati-hati memilih produk dan membaca kandungannya satu per satu. NPURE Cica Acne Expert hadir sebagai rangkaian lengkap yang klaimnya “bumil & busui friendly”, jadi berikut ulasan tiap produknya berdasarkan deskripsi dan kandungan yang tercantum. Untuk pemakaian selama hamil dan menyusui, sebaiknya tetap konsultasikan dengan dokter.
 
 **1. NPURE Centella Asiatica Acne Clear Anti‑Acne Foamy Face Wash 100 ml**
 
@@ -37,14 +37,14 @@ Glutathione yang membantu membuat kulit wajah bersih dari debu & polusi, kulit t
 
 \- Dapat digunakan mulai dari usia 14 tahun, 
 
-\- Aman digunakan untu ibu hamil dan menyusui
+\- Menurut produsen, dapat digunakan ibu hamil dan menyusui (konsultasikan dulu dengan dokter)
 
 kulit berjerawat, serta kulit terasa halus dan segar.
 
 * Tekstur busa lembut, mudah dibilas tanpa rasa kering.
-* Centella Asiatica menembus pori, bersihkan kotoran, dan membunuh 99,9 % bakteri penyebab jerawat.
+* Centella Asiatica menembus pori, bersihkan kotoran, dan membantu mengurangi bakteri penyebab jerawat menurut klaim produsen.
 * Bebas alkohol & SLS, cocok untuk semua jenis kulit, termasuk kulit sensitif.
-* Dermatologically tested, hypoallergenic, halal, serta aman untuk ibu hamil dan menyusui.
+* Dermatologically tested, hypoallergenic, halal, serta menurut produsen dapat digunakan ibu hamil dan menyusui.
 
   BPOM NA18191231648
 
@@ -63,7 +63,7 @@ Hydrating toner dengan pH balance yang mengandung Centella Leaves Extract, 11x A
 * Konsistensi cair ringan, tidak licin, cepat meresap.
 * Ekstrak Centella menghidrasi, menenangkan kemerahan, serta menyiapkan kulit untuk perawatan selanjutnya.
 * 0 % alkohol, non‑comedogenic, halal, cocok untuk kulit berjerawat dan sensitif.
-* Sudah teruji dermatologi, aman untuk bumil & busui.
+* Sudah teruji dermatologi, menurut produsen dapat digunakan bumil & busui.
 
   BPOM 18191231647
 
@@ -71,7 +71,7 @@ Hydrating toner dengan pH balance yang mengandung Centella Leaves Extract, 11x A
 
 **3. NPURE Centella Asiatica Acne Clear Advanced Biome Face Serum 20 ml**
 
-Dilengkapi dengan teknologi terbaru yaitu DENDRICLEARTM - ACNE BIOME TECHNOLOGY yang terbukti efektif mengatasi jerawat di wajah.  Diperkaya dengan 8 Anti-Acne Plant Extracts yang memberikan efek soothing & calming, membantu menenangkan kulit kemerahan, dan menyamarkan noda hitam akibat jerawat.
+Dilengkapi dengan teknologi terbaru yaitu DENDRICLEARTM - ACNE BIOME TECHNOLOGY yang diklaim produsen membantu merawat kulit berjerawat.  Diperkaya dengan 8 Anti-Acne Plant Extracts yang memberikan efek soothing & calming, membantu menenangkan kulit kemerahan, dan menyamarkan noda hitam akibat jerawat.
 
 Formulanya yang pH balance (seimbang dengan pH kulit)  dan diperkaya dengan CICA Madecassoside cocok untuk kulit sensitif dan berjerawat, mengatasi kemerahan, dan memperbaiki tekstur kulit berjerawat. Kulit akan menjadi halus dan tampak lebih cerah.
 
@@ -82,9 +82,9 @@ Formulanya yang pH balance (seimbang dengan pH kulit)  dan diperkaya dengan CIC
 ★ Formula pH balance / sesuai dengan pH kulit
 
 * Serum ringan, tidak lengket, mudah diserap.
-* Centella menenangkan dan mengurangi semua tipe jerawat dalam 7 hari.
+* Centella menenangkan dan membantu merawat kulit berjerawat dengan pemakaian rutin.
 * Tanpa alkohol & pewangi sintetis, dapat dipakai pagi & malam.
-* Dermatologically & clinically tested, halal, aman untuk ibu hamil dan menyusui.
+* Dermatologically & clinically tested, halal, menurut produsen dapat digunakan ibu hamil dan menyusui.
 
 \[PRODUK:NPURE-CICA-SERUM-20ML]
 
@@ -94,21 +94,31 @@ Pelembap bertekstur gel dengan kombinasi 11X Acne Power Fighter dan 5X Ceramide.
 
 Untuk semua jenis kulit, cocok untuk kulit berjerawat
 
-Dapat digunakan ibu hamil & menyusui
+Menurut produsen, dapat digunakan ibu hamil & menyusui
 
 Dapat digunakan mulai dari usia 14 tahun
 
-* Tekstur krim non‑greasy, mengunci kelembapan hingga 24 jam.
+* Tekstur krim non‑greasy, membantu menjaga kelembapan kulit.
 * Centella meredakan jerawat, mengurangi kemerahan, dan memperkuat barrier kulit.
-* 0 % alkohol & pewangi, dermatologically & clinically tested, halal, aman untuk bumil & busui.
+* 0 % alkohol & pewangi, dermatologically & clinically tested, halal, menurut produsen dapat digunakan bumil & busui.
 
   BPOM NA18240100925
 
 \[PRODUK:NPURE-CICA-MOISTURIZER-30G]
 
+**Catatan untuk Ibu Hamil dan Menyusui**
+
+Keterangan "dapat digunakan ibu hamil dan menyusui" di artikel ini adalah keterangan dari produsen, bukan jaminan keamanan dari Rianti. Setiap kehamilan berbeda, dan tidak semua bahan skincare cocok untuk semua orang.
+
+Sebelum menggunakan rangkaian ini — atau produk baru apa pun — selama hamil dan menyusui:
+
+* Konsultasikan daftar kandungannya dengan dokter kandungan atau dokter kulit.
+* Lakukan uji tempel (patch test) terlebih dahulu.
+* Hentikan pemakaian dan periksakan diri jika muncul iritasi atau reaksi yang tidak biasa.
+
 **Kelebihan & Kekurangan**
 
-* **Kelebihan:** formulasi bebas alkohol & SLS, cocok untuk semua jenis kulit, terbukti klinis, halal, dan aman untuk ibu hamil serta menyusui.
+* **Kelebihan:** formulasi bebas alkohol & SLS, cocok untuk semua jenis kulit, teruji dermatologi menurut produsen, halal, dan menurut produsen dapat digunakan ibu hamil serta menyusui.
 * **Kekurangan:** harga relatif tinggi, ukuran kemasan kecil sehingga perlu beli lebih sering, beberapa orang mungkin merasakan efek “sticky” pada serum jika dipakai berlebih.
 
-Secara keseluruhan, rangkaian NPURE Cica Acne Expert memberikan solusi menyeluruh untuk kulit berminyak, berjerawat, dan sensitif, tanpa mengorbankan keamanan bagi ibu hamil atau menyusui. Jika Anda mencari regimen yang simpel, efektif, dan terpercaya, set ini layak dicoba.
+Secara keseluruhan, rangkaian NPURE Cica Acne Expert memberikan solusi menyeluruh untuk kulit berminyak, berjerawat, dan sensitif, dengan keterangan produsen bahwa rangkaian ini dapat digunakan selama hamil dan menyusui — meski begitu, konsultasi dengan dokter tetap dianjurkan sebelum pemakaian. Jika Anda mencari regimen yang simpel, rangkaian ini layak dipertimbangkan.
