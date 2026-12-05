@@ -1,0 +1,87 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+const updatedOn = '6 Desember 2026';
+const contactEmail = 'hello@rianticare.com';
+---
+
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rianti | Kurasi & Inspirasi Skincare untuk Kulit Sehat. Penafian (disclaimer) mengenai konten, rekomendasi produk, dan tautan afiliasi." />
+    <title>Disclaimer | Rianti — Kurasi &amp; Inspirasi Skincare</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rianti" />
+    <meta property="og:title" content="Disclaimer | Rianti — Kurasi &amp; Inspirasi Skincare" />
+    <meta property="og:description" content="Penafian mengenai konten dan rekomendasi produk di Rianti." />
+    <meta property="og:locale" content="id_ID" />
+  </head>
+  <body class="bg-[#FAF9F6] font-sans antialiased text-gray-900">
+    <Header />
+    <main class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <header class="border-b border-[#d7bb72]/60 pb-8 sm:pb-10">
+        <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#5c534d]">Harap dibaca</p>
+        <h1 class="mt-5 text-4xl font-medium tracking-tight text-[#121212] sm:text-6xl">Disclaimer</h1>
+        <p class="mt-5 text-sm text-stone-500">Terakhir diperbarui: {updatedOn}</p>
+      </header>
+
+      <div class="divide-y divide-[#d7bb72]/40">
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Bukan saran medis</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Seluruh konten di Rianti — artikel, ulasan, dan rekomendasi produk — bersifat informasi dan inspirasi umum tentang perawatan kulit. Konten ini bukan pengganti saran, diagnosis, atau perawatan dari dokter, dermatolog, atau tenaga kesehatan profesional.
+          </p>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Jika Anda memiliki kondisi kulit tertentu, alergi, sedang hamil atau menyusui, atau sedang menjalani pengobatan, konsultasikan terlebih dahulu dengan dokter sebelum menggunakan produk apa pun yang disebutkan di situs ini.
+          </p>
+        </section>
+
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Hasil dapat berbeda pada setiap orang</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Informasi produk di situs ini bersumber dari keterangan produsen, label kemasan, dan data pendaftaran BPOM yang tersedia untuk publik. Klaim manfaat suatu produk adalah klaim produsen, bukan jaminan hasil. Hasil pemakaian dapat berbeda pada setiap individu, tergantung jenis dan kondisi kulit, cara pemakaian, dan konsistensi penggunaan.
+          </p>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Lakukan uji tempel (patch test) sebelum menggunakan produk baru, dan hentikan pemakaian apabila muncul iritasi atau reaksi yang tidak diinginkan.
+          </p>
+        </section>
+
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Tautan afiliasi dan iklan</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Beberapa tautan produk di situs ini adalah tautan afiliasi. Jika Anda membeli melalui tautan tersebut, Rianti dapat menerima komisi dari toko atau program afiliasi, tanpa biaya tambahan bagi Anda.
+          </p>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Situs ini juga dapat menampilkan iklan dari pihak ketiga, termasuk Google AdSense. Isi iklan adalah tanggung jawab pengiklan dan tidak selalu mencerminkan pandangan Rianti.
+          </p>
+        </section>
+
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Harga dan ketersediaan produk</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Harga, promo, dan ketersediaan produk dapat berubah sewaktu-waktu mengikuti kebijakan toko. Harga yang berlaku adalah harga yang tertera di halaman toko pada saat pembelian. Transaksi pembelian Anda dilakukan dengan toko pihak ketiga dan tunduk pada ketentuan toko tersebut.
+          </p>
+        </section>
+
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Keakuratan informasi</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Kami berusaha menyajikan informasi yang akurat dan terkini, tetapi tidak menjamin seluruh konten bebas dari kesalahan. Formulasi, kemasan, dan keterangan produk dapat diubah produsen tanpa pemberitahuan. Selalu periksa label kemasan produk yang Anda terima.
+          </p>
+        </section>
+
+        <section class="py-8 sm:py-10">
+          <h2 class="text-2xl font-medium text-[#121212]">Kontak</h2>
+          <p class="mt-4 text-sm leading-7 text-stone-600 sm:text-base sm:leading-8">
+            Pertanyaan terkait halaman ini dapat dikirim ke <a class="text-[#121212] underline decoration-[#c5a059] underline-offset-4" href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+          </p>
+        </section>
+      </div>
+      <p class="mt-6 text-xs leading-5 text-stone-500">Halaman ini memberikan informasi umum dan bukan nasihat hukum atau medis.</p>
+    </main>
+    <Footer />
+  </body>
+</html>

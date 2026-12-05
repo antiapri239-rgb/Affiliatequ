@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard-link
+
+Sitemap: https://www.rianticare.com/sitemap-index.xml
