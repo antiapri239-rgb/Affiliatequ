@@ -78,20 +78,22 @@ Agar tidak salah memilih produk, berikut beberapa tips yang bisa diterapkan:
 
 ### 5. Ringkasan Keamanan Produk SCORA
 
-Berikut adalah ringkasan berdasarkan informasi komposisi yang beredar:
+Berikut adalah ringkasan berdasarkan informasi komposisi yang beredar. Ringkasan ini bukan penilaian medis dan bukan jaminan keamanan untuk setiap individu — anggap sebagai panduan awal untuk didiskusikan dengan dokter:
 
 | Produk SCORA | Ibu Hamil | Ibu Menyusui |
 | :--- | :--- | :--- |
-| D-Panthenol Micellar Water | Boleh | Boleh |
-| Phytobright Micellar Water | Boleh | Boleh |
-| Hydra Calm Micellar Water | Konsultasikan | Boleh dengan pemakaian terbatas |
-| D-Panthenol Serum | Boleh | Boleh |
+| D-Panthenol Micellar Water | Dapat dipertimbangkan* | Dapat dipertimbangkan* |
+| Phytobright Micellar Water | Dapat dipertimbangkan* | Dapat dipertimbangkan* |
+| Hydra Calm Micellar Water | Konsultasikan | Dapat dipertimbangkan dengan pemakaian terbatas |
+| D-Panthenol Serum | Dapat dipertimbangkan* | Dapat dipertimbangkan* |
 | Phytobright Serum | Konsultasikan | Konsultasikan |
-| Hydra Calm Serum | Konsultasikan | Boleh dengan pemakaian terbatas |
-| D-Panthenol Moisturizer | Boleh | Boleh |
+| Hydra Calm Serum | Konsultasikan | Dapat dipertimbangkan dengan pemakaian terbatas |
+| D-Panthenol Moisturizer | Dapat dipertimbangkan* | Dapat dipertimbangkan* |
 | Phytobright Moisturizer | Konsultasikan | Konsultasikan |
 | Bright Me Up Sunscreen | Periksa formula lengkap | Periksa formula lengkap |
 | Tone Up Cream | Periksa formula lengkap | Periksa formula lengkap |
+
+*Dapat dipertimbangkan berdasarkan kandungan yang tertera pada kemasan/katalog; bukan jaminan keamanan. Konsultasikan dengan dokter sebelum memakai produk apa pun selama kehamilan dan menyusui.
 
 **Hydra Calm Cica Micellar Water: Perlu Kehati-hatian**
 *   Salicylic Acid: perlu memperhatikan konsentrasi dan frekuensi penggunaan.
@@ -99,12 +101,18 @@ Berikut adalah ringkasan berdasarkan informasi komposisi yang beredar:
 *   Centella dan Allantoin: membantu menenangkan kulit.
 *(Sumber: Watsons Indonesia)*
 
-**Phytobright Glow Micellar Water: Boleh Digunakan**
+**Phytobright Glow Micellar Water: Dapat Dipertimbangkan**
 *   Niacinamide: membantu meratakan warna kulit.
 *   Allantoin: membantu menenangkan kulit.
 *   Centella Asiatica: membantu merawat kulit.
 *   Glycerin: menjaga kelembapan.
 *(Sumber: Watsons Indonesia)*
+
+### Catatan untuk Ibu Hamil dan Menyusui
+
+Penilaian kandungan di artikel ini berdasarkan informasi komposisi yang tertera pada kemasan dan katalog penjual. Itu bukan jaminan keamanan medis untuk setiap orang, karena kondisi kehamilan dan kulit setiap ibu bisa berbeda.
+
+Sebelum memakai produk apa pun selama hamil dan menyusui, konsultasikan dulu dengan dokter kandungan atau dokter kulit. Lakukan patch test di area kecil kulit, dan hentikan pemakaian bila muncul iritasi atau reaksi yang tidak biasa.
 
 ---
 
