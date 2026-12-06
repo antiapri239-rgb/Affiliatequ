@@ -5,7 +5,7 @@ description: Penasaran apakah Moisturizer dan Tone Up Cream Scora aman untuk ibu
 category: moisturizer
 pubDate: 2026-11-11 21:50
 heroImage: /images/blog/satu-paket-rutin-scora.jpg.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - "scora-moisturizer-all-varian"
