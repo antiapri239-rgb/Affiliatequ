@@ -1,0 +1,51 @@
+name: Terbitkan Artikel Harian
+
+# Jalan tiap hari jam 07:30 WIB (00:30 UTC), lalu menunggu secara acak
+# 10 menit s.d. 2 jam 40 menit di dalam job, supaya jam terbit artikel
+# berbeda-beda setiap hari. Bisa juga dijalankan manual dari tab Actions
+# (workflow_dispatch) — mode manual terbit langsung tanpa menunggu.
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-harian
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Tunggu acak agar jam terbit bervariasi
+        if: github.event_name == 'schedule'
+        run: |
+          DELAY=$((RANDOM % 9000 + 600))
+          echo "Menunggu $DELAY detik sebelum menerbitkan..."
+          sleep $DELAY
+
+      - name: Terbitkan artikel berikutnya dari antrian
+        run: node scripts/publish-next.mjs
+
+      - name: Commit dan push bila ada artikel terbit
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "rianticare-bot"
+            git config user.email "hello@rianticare.com"
+            git add -A
+            git commit -m "publish: artikel harian dari antrian"
+            git pull --rebase origin main
+            git push
+          else
+            echo "Tidak ada perubahan (antrian kosong)."
+          fi
