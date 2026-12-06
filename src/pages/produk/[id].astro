@@ -53,6 +53,14 @@ const socialImage = Astro.site ? new URL(product.image, Astro.site).href : produ
 
 <html lang="id">
   <head>
+    <!-- Google Analytics GA4 -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-LW0BCGNL3J"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag(js, new Date());
+      gtag(config, G-LW0BCGNL3J);
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
