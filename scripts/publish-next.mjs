@@ -1,30 +1,29 @@
-// Robot penerbit Rianticare: menerbitkan 1 artikel per run dari antrian/artikel/
-// Mengambil file bernomor terkecil, mengisi pubDate dengan waktu Jakarta saat ini,
-// mengubah draft menjadi false, memindahkannya ke src/content/blog/, dan menghapus
-// file antriannya. Dijalankan oleh .github/workflows/publish-harian.yml.
-import { readdirSync, readFileSync, writeFileSync, unlinkSync, existsSync } from 'node:fs';
+// Robot penerbit Rianticare: menerbitkan 1 artikel per run dari draft blog.
+// Urutan terbit dibaca dari antrian/urutan.txt (satu nama file per baris).
+// Artikel pertama dalam urutan yang masih draft:true di src/content/blog/
+// diisi pubDate dengan waktu Jakarta saat ini dan diubah menjadi draft:false,
+// lalu namanya dihapus dari daftar urutan. Dijalankan oleh
+// .github/workflows/publish-harian.yml.
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
-const queueDir = 'antrian/artikel';
+const orderPath = 'antrian/urutan.txt';
 const blogDir = 'src/content/blog';
 
-if (!existsSync(queueDir)) {
-  console.log('Folder antrian tidak ada, tidak ada yang diterbitkan.');
+if (!existsSync(orderPath)) {
+  console.log('File antrian/urutan.txt tidak ada, tidak ada yang diterbitkan.');
   process.exit(0);
 }
 
-const files = readdirSync(queueDir)
-  .filter((f) => /^\d+-.*\.md$/.test(f))
-  .sort();
+const slugs = readFileSync(orderPath, 'utf8')
+  .split('\n')
+  .map((s) => s.trim())
+  .filter(Boolean);
 
-if (files.length === 0) {
-  console.log('Antrian kosong, tidak ada yang diterbitkan.');
+if (slugs.length === 0) {
+  console.log('Antrian habis, tidak ada yang diterbitkan.');
   process.exit(0);
 }
-
-const file = files[0];
-const targetName = file.replace(/^\d+-/, '');
-const source = readFileSync(join(queueDir, file), 'utf8');
 
 const parts = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Jakarta',
@@ -38,10 +37,34 @@ const parts = new Intl.DateTimeFormat('en-CA', {
 const p = Object.fromEntries(parts.map((x) => [x.type, x.value]));
 const stamp = `${p.year}-${p.month}-${p.day} ${p.hour}:${p.minute}`;
 
-const out = source
-  .replace(/^pubDate:.*$/m, `pubDate: ${stamp}`)
-  .replace(/^draft:\s*true\s*$/m, 'draft: false');
+let published = null;
+const remaining = [];
 
-writeFileSync(join(blogDir, targetName), out);
-unlinkSync(join(queueDir, file));
-console.log(`Terbit: ${targetName} @ ${stamp} WIB. Sisa antrian: ${files.length - 1} artikel.`);
+for (const slug of slugs) {
+  if (published) {
+    remaining.push(slug);
+    continue;
+  }
+  const path = join(blogDir, slug);
+  if (!existsSync(path)) {
+    console.log(`Lewati (file tidak ditemukan): ${slug}`);
+    continue;
+  }
+  const raw = readFileSync(path, 'utf8');
+  if (!/^draft:\s*true\s*$/m.test(raw)) {
+    console.log(`Lewati (sudah terbit): ${slug}`);
+    continue;
+  }
+  const out = raw
+    .replace(/^pubDate:.*$/m, `pubDate: ${stamp}`)
+    .replace(/^draft:\s*true\s*$/m, 'draft: false');
+  writeFileSync(path, out);
+  published = slug;
+}
+
+writeFileSync(orderPath, remaining.length ? remaining.join('\n') + '\n' : '');
+console.log(
+  published
+    ? `Terbit: ${published} @ ${stamp} WIB. Sisa antrian: ${remaining.length} artikel.`
+    : 'Tidak ada draft yang bisa diterbitkan hari ini.'
+);
