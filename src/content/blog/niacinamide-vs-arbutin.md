@@ -2,9 +2,9 @@
 title: "Niacinamide vs Arbutin: Sama-Sama Pencerah, Bedanya Apa dan Mana yang Cocok untuk Kulitmu?"
 description: Niacinamide dan arbutin sama-sama lagi hype sebagai bahan pencerah, tapi cara kerjanya beda! Yuk, kenali perbedaan, kelebihan, dan cara memilihnya sesuai kondisi kulitmu — lengkap dengan contoh produknya dari katalog Rianticare.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-07 16:33
 heroImage: /images/blog/hero-image-artikel-niacinamide-vs-arbutin.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - glad2glow-pomegranate-niacinamide
