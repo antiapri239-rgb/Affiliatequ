@@ -2,9 +2,9 @@
 title: "Urutan Pemakaian DRVE Skincare Pagi dan Malam yang Benar, Biar Hasilnya Maksimal!"
 description: Bingung urutan pakai DRVE skincare yang benar? Yuk, simak panduan lengkap urutan pemakaian pagi dan malam, dari cleanser sampai sunscreen dan night cream!
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-08 18:40
 heroImage: /images/blog/hero-image-artikel-urutan-drve.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - "1683126856835093158"
