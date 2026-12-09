@@ -2,9 +2,9 @@
 title: "Urutan Pemakaian Wardah Renew You Pagi dan Malam, Biar Retinolnya Bekerja Optimal"
 description: Rangkaian Wardah Renew You punya cleanser, essence toner, serum retinol, day cream, dan night cream. Biar nggak bingung, ini urutan pemakaian pagi dan malam yang benar biar tiap produk bekerja dengan baik.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-09 20:19
 heroImage: /images/blog/hero-image-artikel-urutan-wardah-renew-you.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - WRD-RENEWYOU-FACIALWASH
