@@ -2,9 +2,9 @@
 title: "5 Kesalahan Umum Saat Pakai Sunscreen yang Bikin Perlindungannya Berkurang"
 description: Sudah rajin pakai sunscreen tapi kulit tetap kusam dan muncul flek? Bisa jadi cara pakainya yang kurang tepat. Ini 5 kesalahan umum saat pakai sunscreen yang sering nggak disadari, plus contoh produknya.
 category: sunscreen
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-10 23:22
 heroImage: /images/blog/hero-image-artikel-kesalahan-pakai-sunscreen.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - azarine-hydramax-c-spf50
