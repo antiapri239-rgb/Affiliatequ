@@ -2,9 +2,9 @@
 title: "Skintific 5X Ceramide vs Glad2Glow Ceramide: Moisturizer Skin Barrier, Pilih Mana?"
 description: Sama-sama moisturizer ceramide untuk membantu merawat skin barrier, Skintific 5X Ceramide dan Glad2Glow Blueberry Ceramide punya karakter yang berbeda. Yuk, bandingkan keduanya biar kamu bisa pilih yang paling cocok.
 category: moisturizer
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-12 00:47
 heroImage: /images/blog/hero-image-artikel-skintific-vs-glad2glow-ceramide.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - skintific-5x-ceramide-moisturizer
