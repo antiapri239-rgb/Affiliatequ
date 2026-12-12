@@ -2,9 +2,9 @@
 title: "4 Serum untuk Membantu Memudarkan Flek Hitam dari Katalog Rianticare"
 description: Flek hitam dan noda bekas jerawat butuh perawatan yang sabar dan konsisten. Ini 4 pilihan serum dari katalog Rianticare dengan bahan aktif pencerah yang berbeda, tinggal sesuaikan dengan kebutuhan kulitmu.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-12 22:51
 heroImage: /images/blog/hero-image-artikel-serum-flek-hitam-katalog.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - SRM-002
