@@ -2,9 +2,9 @@
 title: "Layering Serum: Bahan Aktif Apa Saja yang Sebaiknya Tidak Dicampur?"
 description: Layering serum itu seru, tapi nggak semua bahan aktif cocok dipakai berbarengan. Yuk, kenali kombinasi yang sebaiknya dipisah waktu pakainya dan yang umumnya aman digabung, biar kulitmu tetap nyaman.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-13 23:18
 heroImage: /images/blog/hero-image-artikel-layering-serum.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - whitelab-c-dose-serum
