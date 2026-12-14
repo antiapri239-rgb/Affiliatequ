@@ -2,9 +2,9 @@
 title: "Review SKINTIFIC SymWhite 377 Dark Spot Serum: Pencerah untuk Noda Hitam Membandel?"
 description: SKINTIFIC SymWhite 377 Dark Spot Serum mengandalkan bahan pencerah SymWhite 377 untuk membantu menyamarkan noda hitam. Yuk, intip cara kerja, cara pakai, dan untuk siapa serum ini cocok!
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-14 23:02
 heroImage: /images/blog/hero-image-artikel-review-skintific-symwhite-377.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - SRM-003
