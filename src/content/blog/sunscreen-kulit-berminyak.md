@@ -2,9 +2,9 @@
 title: "Sunscreen untuk Kulit Berminyak: Scarlett vs Cyeecare vs Glad2Glow"
 description: Kulit berminyak sering malas pakai sunscreen karena takut makin kilap dan lengket. Yuk, bandingkan tiga sunscreen ringan dari Scarlett, Cyeecare, dan Glad2Glow — mana yang paling cocok untuk kulitmu?
 category: sunscreen
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-16 03:39
 heroImage: /images/blog/hero-image-artikel-sunscreen-kulit-berminyak.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - SCL-SUN-OILY-50
