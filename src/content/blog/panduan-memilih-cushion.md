@@ -2,9 +2,9 @@
 title: "Panduan Memilih Cushion Sesuai Jenis Kulit: Matte, Glow, atau Semi-Matte?"
 description: Bingung memilih cushion karena finish-nya beda-beda? Yuk, kenali perbedaan finish matte, glow, dan semi-matte, kecocokannya dengan jenis kulitmu, plus tips memilih shade dan coverage yang pas!
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-16 19:12
 heroImage: /images/blog/hero-image-artikel-panduan-memilih-cushion.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - skintific-velvet-matte-cushion
