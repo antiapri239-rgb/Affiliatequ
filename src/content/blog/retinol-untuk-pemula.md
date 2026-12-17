@@ -2,9 +2,9 @@
 title: "Retinol untuk Pemula: Mulai Pelan-Pelan, Ini Panduannya"
 description: Baru mau coba retinol? Yuk, kenali cara mulai yang pelan dan aman untuk pemula, lengkap dengan aturan pakai dan contoh produk retinol dari katalog Rianticare.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-17 14:22
 heroImage: /images/blog/hero-image-artikel-retinol-untuk-pemula.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - WRD-RENEWYOU-SERUM
