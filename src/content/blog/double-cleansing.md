@@ -2,9 +2,9 @@
 title: "Double Cleansing: Perlu Nggak Sih? Ini Penjelasannya"
 description: Double cleansing sering disebut kunci kulit bersih, tapi apakah semua orang membutuhkannya? Yuk, bahas kapan metode dua langkah ini perlu, kapan boleh dilewatkan, dan contoh produknya.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-18 15:11
 heroImage: /images/blog/hero-image-artikel-double-cleansing.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - scora-micellar-water-series
