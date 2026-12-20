@@ -2,9 +2,9 @@
 title: "Review Avoskin YSB Serum Tranexamic Acid 3%: Untuk Flek dan Warna Kulit Tidak Merata"
 description: Serum Avoskin YSB menggabungkan tranexamic acid 3% dan glycolic acid untuk membantu merawat tampilan flek dan warna kulit tidak merata. Yuk, simak review lengkapnya di sini.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-20 14:01
 heroImage: /images/blog/hero-image-artikel-review-avoskin-tranexamic-acid.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - SRM-002
