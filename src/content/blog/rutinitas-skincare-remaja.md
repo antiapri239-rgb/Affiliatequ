@@ -2,9 +2,9 @@
 title: "Rutinitas Skincare Remaja yang Simpel: 3 Langkah Tanpa Ribet"
 description: Skincare remaja nggak perlu sepuluh langkah. Cukup cleanser lembut, pelembap, dan sunscreen! Yuk, simak rutinitas simpel 3 langkah plus tips jerawat remaja dan contoh produknya.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-21 14:21
 heroImage: /images/blog/hero-image-artikel-rutinitas-skincare-remaja.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - pigeon-teens-acne-ranger-3in1
