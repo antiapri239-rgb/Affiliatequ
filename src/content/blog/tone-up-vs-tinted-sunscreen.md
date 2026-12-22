@@ -2,9 +2,9 @@
 title: "Tone Up Cream vs Tinted Sunscreen: Bedanya Apa, Perlu Punya Dua-Duanya?"
 description: Tone up cream dan tinted sunscreen sama-sama bikin wajah tampak cerah seketika, tapi fungsinya beda. Yuk, kenali perbedaannya supaya nggak salah pakai, lengkap dengan contoh produknya.
 category: sunscreen
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-22 15:04
 heroImage: /images/blog/hero-image-artikel-tone-up-vs-tinted-sunscreen.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - CYEE-TONEUP-CREAM
