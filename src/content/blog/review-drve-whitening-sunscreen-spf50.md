@@ -2,9 +2,9 @@
 title: "Review DRVE Whitening Sunscreen SPF50 PA+++: Sunscreen Niacinamide Tanpa Whitecast?"
 description: Penasaran sama DRVE Whitening Sunscreen SPF50 PA+++? Yuk, simak review sunscreen dengan niacinamide ini — bahas klaim no whitecast, tekstur, cara pakai yang benar, dan cocoknya untuk siapa saja.
 category: sunscreen
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-23 14:15
 heroImage: /images/blog/hero-image-artikel-review-drve-sunscreen.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - drve-whitening-sunscreen-spf50
