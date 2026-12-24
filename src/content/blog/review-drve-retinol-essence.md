@@ -2,9 +2,9 @@
 title: "Review DRVE Retinol Essence: Essence Retinol untuk Pemula, Cara Pakainya Gimana?"
 description: Penasaran sama DRVE Retinol Essence tapi masih takut mulai retinol? Yuk, simak review dan panduan cara pakainya untuk pemula — dari aturan dua kali seminggu sampai metode sandwich, dibahas lengkap di sini.
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-24 15:44
 heroImage: /images/blog/hero-image-artikel-review-drve-retinol.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - "15973068797842287771"
