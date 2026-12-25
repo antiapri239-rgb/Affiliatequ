@@ -2,9 +2,9 @@
 title: "Baru Mau Coba DRVE? Ini 3 Produk Dasar untuk Pemula, Mulai dari Sini Dulu!"
 description: Baru mau coba skincare DRVE tapi bingung mulai dari mana? Mulai dari 3 produk dasar ini dulu — cleanser, toner pelembap, dan day cream. Simak urutan pakai dan tips naik levelnya di sini!
 category: rutinitas-skincare
-pubDate: 2026-12-07 08:00
+pubDate: 2026-12-25 15:26
 heroImage: /images/blog/hero-image-artikel-drve-untuk-pemula.webp
-draft: true
+draft: false
 advanced:
   productIds:
     - "1683126856835093158"
